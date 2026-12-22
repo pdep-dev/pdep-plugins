@@ -1,0 +1,32 @@
+{
+  "name": "pdep",
+  "version": "0.20.0",
+  "description": "PDEP's guard and workflow tools in Codex. Needs pdep 0.19.0 or later: irm https://pdep.dev/install.ps1 | iex (Windows) or curl -fsSL https://pdep.dev/install.sh | sh.",
+  "author": {
+    "name": "PDEP",
+    "url": "https://pdep.dev"
+  },
+  "homepage": "https://pdep.dev",
+  "repository": "https://github.com/pdep-dev/pdep-plugins",
+  "license": "MIT",
+  "keywords": [
+    "pdep",
+    "governance",
+    "approvals"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "PDEP",
+    "shortDescription": "Plan-first, approved changes",
+    "longDescription": "PDEP makes AI development plan-first. Codex analyses and plans a change, a person approves it, and the guard lets Codex edit only the files the approved plan names. CI then checks that the change kept to the plan. The plugin runs the pdep program installed on your computer.",
+    "developerName": "PDEP",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

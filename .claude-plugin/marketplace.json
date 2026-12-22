@@ -1,0 +1,12 @@
+{
+  "name": "pdep",
+  "owner": { "name": "PDEP", "url": "https://pdep.dev" },
+  "description": "PDEP for Claude Code: plan-first, approved AI development.",
+  "plugins": [
+    {
+      "name": "pdep",
+      "source": "./claude/pdep",
+      "description": "PDEP's guard, prompt rules and workflow tools in Claude Code: the terminal, VS Code and the desktop app's Code tab."
+    }
+  ]
+}

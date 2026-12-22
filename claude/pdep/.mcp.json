@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "pdep": { "command": "pdep", "args": ["mcp"] }
+  }
+}
