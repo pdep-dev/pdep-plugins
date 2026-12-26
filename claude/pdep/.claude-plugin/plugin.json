@@ -1,6 +1,6 @@
 {
   "name": "pdep",
-  "version": "0.21.0",
+  "version": "0.22.0",
   "description": "PDEP's guard, prompt rules and workflow tools in Claude Code. Needs pdep 0.19.0 or later: irm https://pdep.dev/install.ps1 | iex (Windows) or curl -fsSL https://pdep.dev/install.sh | sh.",
   "author": {
     "name": "PDEP",
